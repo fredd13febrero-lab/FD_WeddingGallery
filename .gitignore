@@ -1,0 +1,17 @@
+originals/
+!originals/.gitkeep
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.gallery-cache.json
+*.zip
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+.env
+.env.*
+credentials*
+

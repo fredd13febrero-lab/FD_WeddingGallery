@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Pame &amp; Freddy | Nuestra boda</title>
+  <meta name="description" content="Galería de la boda de Pame y Freddy, celebrada el 8 de agosto de 2026 en Atuntaqui, Ecuador.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:type" content="website"><meta property="og:title" content="Pame &amp; Freddy | Nuestra boda">
+  <meta property="og:description" content="Un día. Una historia. Recuerdos para siempre.">
+  <meta property="og:url" content="https://fredd13febrero-lab.github.io/boda-freddy-pame-galeria/">
+  <meta property="og:image" content="https://fredd13febrero-lab.github.io/boda-freddy-pame-galeria/assets/cover/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pame &amp; Freddy | Nuestra boda">
+  <meta name="twitter:description" content="Un día. Una historia. Recuerdos para siempre.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/cover/placeholder.svg" as="image" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/gallery.css"><link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="assets/vendor/photoswipe/photoswipe.css">
+</head>
+<body>
+  <a class="skip-link" href="#galeria">Saltar a la galería</a>
+  <header class="site-header" id="inicio">
+    <nav class="nav-shell" aria-label="Navegación principal">
+      <a class="monogram" href="#inicio" aria-label="Pame y Freddy, inicio">P <span>&amp;</span> F</a>
+      <button class="menu-toggle icon-button" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu"><span></span><span></span></button>
+      <div class="nav-menu" id="main-menu">
+        <a href="#inicio">Inicio</a><a href="#historia">Nuestra historia</a><a href="#galeria">Galería</a>
+        <button class="nav-favorites text-button" type="button" data-show-favorites>Favoritos <span class="favorite-count" aria-label="0 favoritos">0</span></button>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-share-page aria-label="Compartir galería"><svg aria-hidden="true"><use href="#icon-share"/></svg></button>
+        <button class="icon-button" type="button" data-slideshow-open aria-label="Iniciar presentación"><svg aria-hidden="true"><use href="#icon-play"/></svg></button>
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Activar modo oscuro"><svg aria-hidden="true"><use href="#icon-moon"/></svg></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img id="cover-image" class="hero-image" src="assets/cover/placeholder.svg" alt="Portada de la boda de Pame y Freddy" width="1600" height="1000" fetchpriority="high">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">08 · 08 · 2026</p><h1 id="hero-title">Pame <span>&amp;</span> Freddy</h1>
+        <p class="hero-place">Atuntaqui, Ecuador</p><p class="hero-quote">Un día. Una historia. Recuerdos para siempre.</p>
+        <a class="button button-light" href="#historia">Descubrir nuestra historia</a>
+      </div>
+      <a class="scroll-cue" href="#historia" aria-label="Desplazarse a nuestra historia"><span></span></a>
+    </section>
+
+    <section class="story section" id="historia" aria-labelledby="story-title">
+      <p class="eyebrow">El comienzo de siempre</p><h2 id="story-title">Nuestra historia</h2>
+      <p class="story-copy">Hay momentos que merecen quedarse para siempre. Aquí guardamos las miradas, las sonrisas, los abrazos y cada pequeño instante de un día que llevaremos siempre en el corazón.</p>
+      <p class="signature">Pame &amp; Freddy</p>
+    </section>
+
+    <section class="gallery-section section" id="galeria" aria-labelledby="gallery-title">
+      <div class="section-heading"><div><p class="eyebrow">Los recuerdos</p><h2 id="gallery-title">Nuestra galería</h2></div><p id="gallery-summary">Una colección para volver a vivir cada instante.</p></div>
+      <div class="category-strip" id="category-list" aria-label="Categorías de fotografías"></div>
+      <div class="gallery-toolbar">
+        <div><h3 id="active-category">Todas las fotografías</h3><p id="photo-counter" aria-live="polite">Mostrando 0 de 0 fotografías</p></div>
+        <div class="toolbar-actions">
+          <button class="button button-secondary" type="button" data-download-category hidden>Descargar categoría</button>
+          <div class="view-switch" role="group" aria-label="Vista de galería">
+            <button type="button" data-view="masonry" aria-label="Vista masonry" aria-pressed="true"><svg aria-hidden="true"><use href="#icon-masonry"/></svg></button>
+            <button type="button" data-view="grid" aria-label="Cuadrícula uniforme" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-grid"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-frame"><span>P <i>&amp;</i> F</span></div><h3>Aquí comenzará nuestra historia en imágenes</h3>
+        <p>Las fotografías aparecerán cuando se preparen desde la carpeta de originales.</p>
+      </div>
+      <div class="photo-grid masonry" id="photo-grid" aria-live="polite"></div>
+      <div class="load-more-wrap"><button class="button button-dark" id="load-more" type="button" hidden>Ver más fotografías</button></div>
+    </section>
+
+    <section class="favorites-panel section" id="favoritos" hidden aria-labelledby="favorites-title">
+      <div class="section-heading"><div><p class="eyebrow">Tu selección</p><h2 id="favorites-title">Mis favoritos</h2></div>
+        <button class="button button-dark" type="button" data-download-favorites>Descargar mis favoritos</button></div>
+      <p>Esta selección se guarda únicamente en este navegador y no se sincroniza entre dispositivos.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>Gracias por ser parte de nuestra historia.</p><p class="signature">Pame &amp; Freddy</p><p>08.08.2026</p>
+    <a href="https://fredd13febrero-lab.github.io/boda-freddy-pame/" rel="noopener">Volver a nuestra invitación</a><p id="photographer-credit" hidden></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="download-progress" id="download-progress" role="dialog" aria-modal="true" aria-labelledby="download-title" hidden><div><h2 id="download-title">Preparando descarga</h2><progress value="0" max="100"></progress><p>Procesando fotografías…</p><button type="button" class="button button-secondary" data-cancel-download>Cancelar</button></div></div>
+
+  <dialog class="share-dialog" id="share-dialog"><button class="dialog-close icon-button" aria-label="Cerrar"><svg aria-hidden="true"><use href="#icon-close"/></svg></button><h2>Compartir este recuerdo</h2><button type="button" data-share-native>Compartir</button><button type="button" data-copy-link>Copiar enlace</button><a data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a></dialog>
+
+  <div class="slideshow" id="slideshow" hidden role="dialog" aria-modal="true" aria-label="Presentación de fotografías" tabindex="-1">
+    <img alt=""><div class="slideshow-top"><span data-slideshow-counter></span><button class="icon-button" data-slideshow-close aria-label="Salir de la presentación"><svg aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+    <button class="slide-arrow prev" data-slideshow-prev aria-label="Fotografía anterior">‹</button><button class="slide-arrow next" data-slideshow-next aria-label="Fotografía siguiente">›</button>
+    <div class="slideshow-controls"><button data-slideshow-toggle aria-label="Pausar presentación"><svg aria-hidden="true"><use href="#icon-pause"/></svg></button><label>Intervalo <select data-slideshow-interval><option value="3000">3 s</option><option value="5000" selected>5 s</option><option value="8000">8 s</option></select></label></div>
+  </div>
+
+  <svg class="svg-sprite" aria-hidden="true"><symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></symbol><symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></symbol><symbol id="icon-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m18 0V3h-5M3 16v5h5m8 0h5v-5"/></symbol><symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></symbol><symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol><symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></symbol><symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"/></symbol><symbol id="icon-masonry" viewBox="0 0 24 24"><path d="M4 4h7v10H4zm11 0h5v6h-5zM4 18h7v2H4zm11-4h5v6h-5z"/></symbol><symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol></svg>
+  <script src="assets/vendor/jszip/jszip.min.js" defer></script><script type="module" src="js/app.js"></script>
+</body>
+</html>
