@@ -2,9 +2,275 @@
   "couple": "Pame & Freddy",
   "eventDate": "2026-08-08",
   "location": "Atuntaqui, Ecuador",
-  "cover": "",
+  "cover": "assets/cover/cover.jpg",
   "coverPosition": "50% 50%",
-  "totalPhotos": 0,
-  "categories": [],
-  "photos": []
+  "totalPhotos": 18,
+  "categories": [
+    {
+      "id": "preparativos",
+      "label": "Preparativos",
+      "count": 1
+    },
+    {
+      "id": "ceremonia",
+      "label": "La ceremonia",
+      "count": 3
+    },
+    {
+      "id": "pareja",
+      "label": "Nosotros",
+      "count": 6
+    },
+    {
+      "id": "detalles",
+      "label": "Los detalles",
+      "count": 1
+    },
+    {
+      "id": "familia-amigos",
+      "label": "Familia y amigos",
+      "count": 4
+    },
+    {
+      "id": "celebracion",
+      "label": "La celebración",
+      "count": 3
+    }
+  ],
+  "photos": [
+    {
+      "id": "preparativos-dsc2341-a8bba1f2",
+      "category": "preparativos",
+      "categoryLabel": "Preparativos",
+      "thumbnail": "assets/photos/thumbnails/preparativos-dsc2341-a8bba1f2.webp",
+      "image": "assets/photos/web/preparativos-dsc2341-a8bba1f2.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 264737,
+      "alt": "Fotografía de preparativos de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0001.jpg",
+      "order": 1
+    },
+    {
+      "id": "ceremonia-dsc-0035-8945bcf5",
+      "category": "ceremonia",
+      "categoryLabel": "La ceremonia",
+      "thumbnail": "assets/photos/thumbnails/ceremonia-dsc-0035-8945bcf5.webp",
+      "image": "assets/photos/web/ceremonia-dsc-0035-8945bcf5.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 477072,
+      "alt": "Fotografía de la ceremonia de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0002.jpg",
+      "order": 2
+    },
+    {
+      "id": "ceremonia-dsc-0063-c3fa1372",
+      "category": "ceremonia",
+      "categoryLabel": "La ceremonia",
+      "thumbnail": "assets/photos/thumbnails/ceremonia-dsc-0063-c3fa1372.webp",
+      "image": "assets/photos/web/ceremonia-dsc-0063-c3fa1372.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 343835,
+      "alt": "Fotografía de la ceremonia de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0003.jpg",
+      "order": 3
+    },
+    {
+      "id": "ceremonia-dsc-0081-b4654041",
+      "category": "ceremonia",
+      "categoryLabel": "La ceremonia",
+      "thumbnail": "assets/photos/thumbnails/ceremonia-dsc-0081-b4654041.webp",
+      "image": "assets/photos/web/ceremonia-dsc-0081-b4654041.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 364341,
+      "alt": "Fotografía de la ceremonia de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0004.jpg",
+      "order": 4
+    },
+    {
+      "id": "pareja-dsc2753-1a7bb6ee",
+      "category": "pareja",
+      "categoryLabel": "Nosotros",
+      "thumbnail": "assets/photos/thumbnails/pareja-dsc2753-1a7bb6ee.webp",
+      "image": "assets/photos/web/pareja-dsc2753-1a7bb6ee.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 501201,
+      "alt": "Fotografía de nosotros de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0005.jpg",
+      "order": 5
+    },
+    {
+      "id": "pareja-dsc2765-adeb5400",
+      "category": "pareja",
+      "categoryLabel": "Nosotros",
+      "thumbnail": "assets/photos/thumbnails/pareja-dsc2765-adeb5400.webp",
+      "image": "assets/photos/web/pareja-dsc2765-adeb5400.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 562229,
+      "alt": "Fotografía de nosotros de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0006.jpg",
+      "order": 6
+    },
+    {
+      "id": "pareja-dsc2775-1ed14832",
+      "category": "pareja",
+      "categoryLabel": "Nosotros",
+      "thumbnail": "assets/photos/thumbnails/pareja-dsc2775-1ed14832.webp",
+      "image": "assets/photos/web/pareja-dsc2775-1ed14832.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 614045,
+      "alt": "Fotografía de nosotros de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0007.jpg",
+      "order": 7
+    },
+    {
+      "id": "pareja-dsc2777-625b6d92",
+      "category": "pareja",
+      "categoryLabel": "Nosotros",
+      "thumbnail": "assets/photos/thumbnails/pareja-dsc2777-625b6d92.webp",
+      "image": "assets/photos/web/pareja-dsc2777-625b6d92.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 448500,
+      "alt": "Fotografía de nosotros de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0008.jpg",
+      "order": 8
+    },
+    {
+      "id": "pareja-dsc2778-ee47ea75",
+      "category": "pareja",
+      "categoryLabel": "Nosotros",
+      "thumbnail": "assets/photos/thumbnails/pareja-dsc2778-ee47ea75.webp",
+      "image": "assets/photos/web/pareja-dsc2778-ee47ea75.jpg",
+      "width": 1600,
+      "height": 2400,
+      "fileSize": 461883,
+      "alt": "Fotografía de nosotros de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0009.jpg",
+      "order": 9
+    },
+    {
+      "id": "pareja-dsc-0111-a49cafeb",
+      "category": "pareja",
+      "categoryLabel": "Nosotros",
+      "thumbnail": "assets/photos/thumbnails/pareja-dsc-0111-a49cafeb.webp",
+      "image": "assets/photos/web/pareja-dsc-0111-a49cafeb.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 527146,
+      "alt": "Fotografía de nosotros de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0010.jpg",
+      "order": 10
+    },
+    {
+      "id": "detalles-dsc2401-ec7f9799",
+      "category": "detalles",
+      "categoryLabel": "Los detalles",
+      "thumbnail": "assets/photos/thumbnails/detalles-dsc2401-ec7f9799.webp",
+      "image": "assets/photos/web/detalles-dsc2401-ec7f9799.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 430968,
+      "alt": "Fotografía de los detalles de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0011.jpg",
+      "order": 11
+    },
+    {
+      "id": "familia-amigos-dsc2415-4d4a6ae6",
+      "category": "familia-amigos",
+      "categoryLabel": "Familia y amigos",
+      "thumbnail": "assets/photos/thumbnails/familia-amigos-dsc2415-4d4a6ae6.webp",
+      "image": "assets/photos/web/familia-amigos-dsc2415-4d4a6ae6.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 551045,
+      "alt": "Fotografía de familia y amigos de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0012.jpg",
+      "order": 12
+    },
+    {
+      "id": "familia-amigos-dsc2615-7cd669ff",
+      "category": "familia-amigos",
+      "categoryLabel": "Familia y amigos",
+      "thumbnail": "assets/photos/thumbnails/familia-amigos-dsc2615-7cd669ff.webp",
+      "image": "assets/photos/web/familia-amigos-dsc2615-7cd669ff.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 594541,
+      "alt": "Fotografía de familia y amigos de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0013.jpg",
+      "order": 13
+    },
+    {
+      "id": "familia-amigos-dsc-0018-0440ab68",
+      "category": "familia-amigos",
+      "categoryLabel": "Familia y amigos",
+      "thumbnail": "assets/photos/thumbnails/familia-amigos-dsc-0018-0440ab68.webp",
+      "image": "assets/photos/web/familia-amigos-dsc-0018-0440ab68.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 472029,
+      "alt": "Fotografía de familia y amigos de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0014.jpg",
+      "order": 14
+    },
+    {
+      "id": "familia-amigos-dsc-0032-26895300",
+      "category": "familia-amigos",
+      "categoryLabel": "Familia y amigos",
+      "thumbnail": "assets/photos/thumbnails/familia-amigos-dsc-0032-26895300.webp",
+      "image": "assets/photos/web/familia-amigos-dsc-0032-26895300.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 512463,
+      "alt": "Fotografía de familia y amigos de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0015.jpg",
+      "order": 15
+    },
+    {
+      "id": "celebracion-dsc3173-d5c17b44",
+      "category": "celebracion",
+      "categoryLabel": "La celebración",
+      "thumbnail": "assets/photos/thumbnails/celebracion-dsc3173-d5c17b44.webp",
+      "image": "assets/photos/web/celebracion-dsc3173-d5c17b44.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 586274,
+      "alt": "Fotografía de la celebración de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0016.jpg",
+      "order": 16
+    },
+    {
+      "id": "celebracion-dsc3186-ca9f5587",
+      "category": "celebracion",
+      "categoryLabel": "La celebración",
+      "thumbnail": "assets/photos/thumbnails/celebracion-dsc3186-ca9f5587.webp",
+      "image": "assets/photos/web/celebracion-dsc3186-ca9f5587.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 550715,
+      "alt": "Fotografía de la celebración de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0017.jpg",
+      "order": 17
+    },
+    {
+      "id": "celebracion-dsc3189-fd59108b",
+      "category": "celebracion",
+      "categoryLabel": "La celebración",
+      "thumbnail": "assets/photos/thumbnails/celebracion-dsc3189-fd59108b.webp",
+      "image": "assets/photos/web/celebracion-dsc3189-fd59108b.jpg",
+      "width": 2400,
+      "height": 1600,
+      "fileSize": 562418,
+      "alt": "Fotografía de la celebración de Pame y Freddy",
+      "downloadName": "Pame-Freddy-2026-0018.jpg",
+      "order": 18
+    }
+  ]
 }
