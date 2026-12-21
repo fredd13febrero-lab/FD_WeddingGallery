@@ -20,7 +20,8 @@ def main()->int:
         if 'category' in p or 'categoryLabel' in p:errors.append(f'{label}: contiene datos de categoría')
         for key in ('thumbnail','image'):
             value=p.get(key,'')
-            if not SAFE.match(value) or not value.startswith('assets/photos/web/'):errors.append(f'{label}: ruta {key} insegura o fuera de assets/photos/web: {value}');continue
+            expected_root='assets/photos/thumbnails/' if key=='thumbnail' else 'assets/photos/web/'
+            if not SAFE.match(value) or not value.startswith(expected_root):errors.append(f'{label}: ruta {key} insegura o fuera de {expected_root}: {value}');continue
             path=ROOT/value;manifest_paths.add(value)
             if not path.is_file():errors.append(f'{label}: no existe {value}');continue
             try:

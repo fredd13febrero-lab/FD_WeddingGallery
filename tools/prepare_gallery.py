@@ -5,7 +5,7 @@ import hashlib, json, re, sys
 from pathlib import Path
 from PIL import Image, UnidentifiedImageError
 
-ROOT=Path(__file__).resolve().parents[1];WEB=ROOT/'assets/photos/web';DATA=ROOT/'data/gallery.json'
+ROOT=Path(__file__).resolve().parents[1];WEB=ROOT/'assets/photos/web';THUMBNAILS=ROOT/'assets/photos/thumbnails';DATA=ROOT/'data/gallery.json'
 SUPPORTED={'.jpg','.jpeg','.png','.webp'};LIMIT_WARN=800*1024**2;LIMIT_ERROR=1024**3
 def natural(value:str):return [int(x) if x.isdigit() else x.casefold() for x in re.split(r'(\d+)',value)]
 def photo_id(path:Path)->str:
@@ -28,7 +28,9 @@ def main()->int:
             with Image.open(source) as image:width,height=image.size;image.verify()
         except (OSError,UnidentifiedImageError) as exc:errors.append(f'{public_path}: {exc}');continue
         order=len(photos)+1
-        photos.append({'id':photo_id(relative),'thumbnail':public_path,'image':public_path,'width':width,'height':height,'fileSize':source.stat().st_size,'alt':f'Fotografía de la boda de Pame y Freddy, recuerdo {order}','downloadName':f'Pame-Freddy-2026-{order:04d}{source.suffix.lower()}','order':order})
+        thumbnail=THUMBNAILS/relative
+        thumbnail_path=thumbnail.relative_to(ROOT).as_posix() if thumbnail.is_file() else public_path
+        photos.append({'id':photo_id(relative),'thumbnail':thumbnail_path,'image':public_path,'width':width,'height':height,'fileSize':source.stat().st_size,'alt':f'Fotografía de la boda de Pame y Freddy, recuerdo {order}','downloadName':f'Pame-Freddy-2026-{order:04d}{source.suffix.lower()}','order':order})
     gallery={'couple':'Pame & Freddy','eventDate':'2026-08-08','location':'Atuntaqui, Ecuador','cover':'assets/cover/cover.jpg' if (ROOT/'assets/cover/cover.jpg').is_file() else '','coverPosition':'50% 50%','totalPhotos':len(photos),'photos':photos}
     DATA.parent.mkdir(parents=True,exist_ok=True);DATA.write_text(json.dumps(gallery,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     published=sum(p.stat().st_size for p in ROOT.rglob('*') if publishable(p));print(f'Fotografías detectadas: {len(photos)}\nSitio publicable estimado: {human(published)}')
