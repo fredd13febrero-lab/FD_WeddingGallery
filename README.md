@@ -43,11 +43,11 @@ FD_WeddingGallery/
 ## Funcionalidades
 
 - Hero cinematográfico configurable y placeholder local cuando no hay portada.
-- Categorías generadas desde JSON, sin categorías vacías, filtros y enlaces `#categoria=ceremonia`.
+- Galería general generada automáticamente con todas las fotografías publicadas.
 - Galería Masonry real por columnas y cuadrícula uniforme, carga en lotes de 36 y dimensiones explícitas.
 - PhotoSwipe con navegación, zoom, swipe, teclado, contador, favorito, descarga y enlace directo `#foto=id`.
 - Favoritos persistentes en `localStorage`, filtro dedicado y contador.
-- ZIP de favoritos o categoría dividido en grupos máximos de 50 imágenes o 50 MB, con progreso y cancelación.
+- ZIP de favoritos o de la galería dividido en grupos máximos de 50 imágenes o 50 MB, con progreso y cancelación.
 - Descarga individual de la copia web publicada.
 - Presentación a pantalla completa con pausa, navegación e intervalos de 3, 5 y 8 segundos.
 - Web Share API, copia al portapapeles y WhatsApp.
@@ -69,19 +69,15 @@ python -m pip install -r requirements.txt
 
 En macOS/Linux, la activación es `source .venv/bin/activate`.
 
-## Organizar los originales
+## Añadir fotografías
 
-Coloca las fotos sin cambiar la estructura:
+Coloca las fotografías directamente en `assets/photos/web/`. Se permiten subcarpetas y no es necesario clasificarlas ni cambiar sus nombres:
 
 ```text
-originals/
-├── portada/               # se usa la primera imagen por orden natural
-├── preparativos/
-├── ceremonia/
-├── pareja/
-├── detalles/
-├── familia-amigos/
-└── celebracion/
+assets/photos/web/
+├── foto-001.jpg
+└── cualquier-subcarpeta/
+    └── foto-002.webp
 ```
 
 Se aceptan JPG, JPEG, PNG y WebP. HEIC/HEIF se detectan y omiten con una instrucción clara: conviértelos previamente a JPEG o integra opcionalmente `pillow-heif`. El script nunca modifica ni elimina originales.
@@ -93,15 +89,7 @@ python tools/prepare_gallery.py
 python tools/validate_gallery.py
 ```
 
-La generación crea miniaturas WebP de hasta 480 px y copias web JPEG progresivas de hasta 2400 px. Aplica orientación EXIF, intenta convertir perfiles compatibles a sRGB y no conserva EXIF/GPS. Los archivos pequeños no se amplían. La caché `.gallery-cache.json` evita reprocesar imágenes sin cambios.
-
-Opciones disponibles:
-
-```powershell
-python tools/prepare_gallery.py --max-size 2000 --cover-size 2560 --thumbnail-size 420 --jpeg-quality 82 --webp-quality 76
-```
-
-Si el sitio se acerca a 800 MB, reduce primero `--max-size` a 2000 o 1800 y luego `--jpeg-quality` gradualmente. El script advierte por encima de 800 MB y la validación falla por encima de 1 GB. Nunca borres originales para ajustar la publicación: permanecen fuera del repositorio.
+La generación recorre esa carpeta de forma recursiva, lee las dimensiones y crea `data/gallery.json`. Las imágenes se utilizan directamente como vista previa, ampliación y descarga. El script advierte por encima de 800 MB y la validación falla por encima de 1 GB.
 
 ## Ejecución local
 
@@ -119,11 +107,11 @@ Edita `js/config.js` para la URL final, tamaño de lote, límites ZIP, posición
 
 ## Actualizar fotografías
 
-1. Añade, sustituye o elimina archivos dentro de `originals/`.
+1. Añade, sustituye o elimina archivos dentro de `assets/photos/web/`, incluidas sus subcarpetas.
 2. Ejecuta `python tools/prepare_gallery.py`.
 3. Ejecuta `python tools/validate_gallery.py`.
-4. Revisa localmente portada, filtros, imágenes y enlaces directos.
-5. Confirma únicamente `assets/photos`, `assets/cover`, `data/gallery.json` y el código; nunca `originals/`.
+4. Revisa localmente portada, imágenes y enlaces directos.
+5. Confirma `assets/photos/web`, `assets/cover`, `data/gallery.json` y el código.
 
 ## Publicar en GitHub Pages
 
@@ -152,7 +140,7 @@ No se declaran puntuaciones de Lighthouse: deben medirse con fotografías reales
 
 ## Validación
 
-`tools/validate_gallery.py` verifica JSON, IDs únicos, categorías, rutas, ausencia de referencias a originales, dimensiones reales, imágenes legibles, rutas compatibles con GitHub Pages y límites de almacenamiento.
+`tools/validate_gallery.py` verifica JSON, IDs únicos, cobertura completa de `assets/photos/web/`, dimensiones reales, imágenes legibles, rutas compatibles con GitHub Pages y límites de almacenamiento.
 
 ## Limitaciones y mejoras futuras
 
