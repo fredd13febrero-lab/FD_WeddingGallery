@@ -5,3 +5,7 @@ export const CONFIG = Object.freeze({
 });
 export const STORAGE={favorites:'pf-gallery-favorites',theme:'pf-gallery-theme',view:'pf-gallery-view'};
 
+export const VIDEOS=Object.freeze([
+  {src:'assets/videos/Boda_Groove.mp4',poster:'assets/photos/web/celebracion/_DSC3189.jpg',title:'El ritmo de nuestra boda',caption:'Una noche para recordar',duration:'1:24'}
+]);
+
