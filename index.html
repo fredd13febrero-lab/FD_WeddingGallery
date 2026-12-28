@@ -58,7 +58,18 @@
         <div><p class="eyebrow">Nuestra historia en movimiento</p><h2 id="video-title">Revive el momento</h2></div>
         <p>Un recuerdo para volver a sentir la alegría, los abrazos y la emoción de nuestro día.</p>
       </div>
-      <div class="video-gallery" id="video-gallery"></div>
+      <div class="video-gallery" id="video-gallery">
+        <article class="video-card">
+          <div class="video-frame">
+            <video controls preload="metadata" playsinline poster="assets/photos/web/celebracion/_DSC3189.jpg" aria-label="El ritmo de nuestra boda">
+              <source src="assets/videos/Boda_Groove.mp4" type="video/mp4">
+              <p class="video-fallback">Tu navegador no puede reproducir este video. <a href="assets/videos/Boda_Groove.mp4">Descargar video</a></p>
+            </video>
+            <button class="video-play" type="button" aria-label="Reproducir El ritmo de nuestra boda"><svg aria-hidden="true"><use href="#icon-play"/></svg></button>
+          </div>
+          <div class="video-copy"><div><p class="eyebrow">Una noche para recordar</p><h3>El ritmo de nuestra boda</h3></div><span aria-label="Duración 1 minuto y 24 segundos">1:24</span></div>
+        </article>
+      </div>
     </section>
 
     <section class="gallery-section section" id="galeria" aria-labelledby="gallery-title">
@@ -104,6 +115,6 @@
   </div>
 
   <svg class="svg-sprite" aria-hidden="true"><symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></symbol><symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></symbol><symbol id="icon-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m18 0V3h-5M3 16v5h5m8 0h5v-5"/></symbol><symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></symbol><symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol><symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></symbol><symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"/></symbol><symbol id="icon-masonry" viewBox="0 0 24 24"><path d="M4 4h7v10H4zm11 0h5v6h-5zM4 18h7v2H4zm11-4h5v6h-5z"/></symbol><symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol></svg>
-  <script src="assets/vendor/jszip/jszip.min.js" defer></script><script type="module" src="js/app.js"></script>
+  <script src="assets/vendor/jszip/jszip.min.js" defer></script><script type="module" src="js/app.js?v=2"></script>
 </body>
 </html>

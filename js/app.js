@@ -1,4 +1,4 @@
-import {CONFIG,STORAGE,VIDEOS} from './config.js';
+import {CONFIG,STORAGE} from './config.js';
 import {loadGallery,GalleryView} from './gallery.js';
 import {Favorites} from './favorites.js';
 import {Downloads} from './downloads.js';
@@ -29,18 +29,10 @@ function setupUI(){
   addEventListener('hashchange',parseHash);
 }
 function setupVideos(){
-  const container=$('#video-gallery');
-  VIDEOS.forEach(item=>{
-    const article=document.createElement('article');article.className='video-card';
-    const frame=document.createElement('div');frame.className='video-frame';
-    const video=document.createElement('video');video.controls=true;video.preload='metadata';video.playsInline=true;video.poster=item.poster;video.setAttribute('aria-label',item.title);
-    const source=document.createElement('source');source.src=item.src;source.type='video/mp4';video.append(source);
-    const fallback=document.createElement('p');fallback.className='video-fallback';fallback.append('Tu navegador no puede reproducir este video. ');const link=document.createElement('a');link.href=item.src;link.textContent='Descargar video';fallback.append(link);video.append(fallback);
-    const play=document.createElement('button');play.className='video-play';play.type='button';play.setAttribute('aria-label',`Reproducir ${item.title}`);play.innerHTML='<svg aria-hidden="true"><use href="#icon-play"/></svg>';
+  document.querySelectorAll('.video-card').forEach(card=>{
+    const video=card.querySelector('video');const play=card.querySelector('.video-play');if(!video||!play)return;
     play.onclick=()=>video.play();video.addEventListener('play',()=>{play.hidden=true;document.querySelectorAll('#video-gallery video').forEach(other=>{if(other!==video)other.pause()})});video.addEventListener('ended',()=>{play.hidden=false});
-    frame.append(video,play);const copy=document.createElement('div');copy.className='video-copy';const text=document.createElement('div');const eyebrow=document.createElement('p');eyebrow.className='eyebrow';eyebrow.textContent=item.caption;const title=document.createElement('h3');title.textContent=item.title;text.append(eyebrow,title);const duration=document.createElement('span');duration.textContent=item.duration;duration.setAttribute('aria-label',`Duración ${item.duration}`);copy.append(text,duration);article.append(frame,copy);container.append(article);
   });
-  if(!VIDEOS.length)$('#videos').hidden=true;
 }
 async function init(){setupUI();setupVideos();favorites.updateCount();try{data=await loadGallery();gallery.setPhotos(data.photos);lightbox.setPhotos(data.photos);$('[data-download-gallery]').hidden=!data.photos.length;const cover=$('#cover-image');cover.style.setProperty('--cover-position',data.coverPosition||CONFIG.coverPosition);if(data.cover){cover.src=data.cover;const preload=document.querySelector('link[rel=preload][as=image]');if(preload)preload.href=data.cover}if(CONFIG.photographer){const credit=$('#photographer-credit');credit.textContent=`Fotografía: ${CONFIG.photographer}`;credit.hidden=false}parseHash()}catch(error){console.error(error);$('#empty-state').hidden=false;toast('No se pudo cargar la galería. Abre el sitio mediante un servidor local.')}}
 init();
