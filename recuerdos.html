@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Recuerdos de invitados | Pame &amp; Freddy</title>
+  <meta name="description" content="Comparte y descubre los recuerdos de los invitados de la boda de Pame y Freddy.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="assets/vendor/photoswipe/photoswipe.css">
+  <link rel="stylesheet" href="css/recuerdos.css">
+</head>
+<body class="guest-page">
+  <a class="skip-link" href="#recuerdos-galeria">Saltar a los recuerdos</a>
+  <header class="site-header scrolled" id="inicio">
+    <nav class="nav-shell" aria-label="Navegación principal">
+      <a class="monogram" href="index.html" aria-label="Pame y Freddy, página principal">P <span>&amp;</span> F</a>
+      <button class="menu-toggle icon-button" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu"><span></span><span></span></button>
+      <div class="nav-menu" id="main-menu">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#videos">Videos</a>
+        <a href="index.html#galeria">Galería</a>
+        <a href="#recuerdos-galeria" aria-current="page">Recuerdos de invitados</a>
+      </div>
+      <div class="nav-actions"><button class="icon-button" type="button" data-theme-toggle aria-label="Activar modo oscuro"><svg aria-hidden="true"><use href="#icon-moon"/></svg></button></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="guest-hero" aria-labelledby="guest-title">
+      <figure class="guest-hero-photo">
+        <img src="assets/photos/web/_DSC2787.jpg" alt="Pame y Freddy el día de su boda" width="1600" height="2400">
+      </figure>
+      <div class="guest-hero-copy">
+        <p class="eyebrow">Recuerdos de invitados</p>
+        <h1 id="guest-title">Nuestra boda<br>desde tu mirada</h1>
+        <p>Cada mirada cuenta una historia diferente. Comparte con nosotros esos pequeños y grandes momentos que capturaste durante nuestro día especial.</p>
+        <button class="button button-dark" type="button" data-open-upload>Compartir mis recuerdos</button>
+      </div>
+    </section>
+
+    <section class="guest-gallery-section section" id="recuerdos-galeria" aria-labelledby="memories-title">
+      <div class="section-heading guest-heading"><div><p class="eyebrow">Momentos compartidos</p><h2 id="memories-title">Los recuerdos que compartimos</h2></div><p>Gracias por ayudarnos a conservar cada instante de este día tan especial.</p></div>
+      <div class="guest-toolbar">
+        <div class="guest-filters" role="group" aria-label="Filtrar recuerdos">
+          <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="photo" aria-pressed="false">Fotografías</button>
+          <button type="button" data-filter="video" aria-pressed="false">Videos</button>
+        </div>
+        <div class="guest-toolbar-meta"><span id="memory-count" aria-live="polite">0 recuerdos</span><button class="refresh-button" type="button" data-refresh aria-label="Actualizar galería"><svg aria-hidden="true"><use href="#icon-refresh"/></svg> Actualizar</button></div>
+      </div>
+      <div class="service-notice" id="service-notice" hidden role="status"></div>
+      <div class="guest-empty" id="guest-empty" hidden><span>P <i>&amp;</i> F</span><h3>Los primeros recuerdos están por llegar</h3><p>Comparte tus fotos y videos para comenzar esta historia colectiva.</p></div>
+      <div class="guest-grid" id="guest-grid" aria-live="polite"></div>
+      <div class="guest-loading" id="guest-loading" hidden><span></span><p>Cargando recuerdos…</p></div>
+      <div class="load-more-wrap"><button class="button button-secondary" id="guest-load-more" type="button" hidden>Ver más recuerdos</button></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>Gracias por compartir nuestra historia.</p><p class="signature">Pame &amp; Freddy</p><p>08 de Agosto 2026<br>Atuntaqui - Ecuador</p><a href="index.html">Volver a la galería profesional</a></footer>
+
+  <dialog class="upload-dialog" id="upload-dialog" aria-labelledby="upload-title">
+    <form id="upload-form" method="dialog" novalidate>
+      <div class="dialog-header"><div><p class="eyebrow">Tu mirada también es parte</p><h2 id="upload-title">Compartir mis recuerdos</h2></div><button class="dialog-close icon-button" type="button" data-close-upload aria-label="Cerrar"><svg aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+      <div class="form-grid">
+        <label>Nombre de quien comparte <span>Opcional</span><input id="uploader-name" name="uploader_name" type="text" maxlength="100" autocomplete="name" placeholder="Tu nombre"></label>
+        <label>Mensaje para los novios <span>Opcional</span><textarea id="uploader-message" name="message" maxlength="250" rows="3" placeholder="Escribe unas palabras…"></textarea><small><output id="message-count">0</output>/250</small></label>
+      </div>
+      <div class="drop-zone" id="drop-zone" tabindex="0" role="button" aria-controls="guest-files">
+        <svg aria-hidden="true"><use href="#icon-upload"/></svg><strong>Arrastra aquí tus fotos y videos</strong><span>o selecciona desde tu dispositivo</span><span class="button button-secondary">Elegir archivos</span>
+        <input id="guest-files" type="file" multiple accept=".jpg,.jpeg,.png,.webp,.heic,.heif,.mp4,.mov,image/jpeg,image/png,image/webp,image/heic,image/heif,video/mp4,video/quicktime" hidden>
+      </div>
+      <p class="upload-limits">Hasta 20 fotografías (20 MB cada una) y 3 videos (30 MB cada uno). Formatos: JPG, PNG, WebP, MP4 y MOV.</p>
+      <div class="file-errors" id="file-errors" role="alert" hidden></div>
+      <div class="upload-queue" id="upload-queue"></div>
+      <label class="consent"><input id="share-consent" type="checkbox" required><span>Confirmo que tengo autorización para compartir este contenido. Entiendo que será visible y descargable por otras personas con acceso a esta página.</span></label>
+      <div class="upload-progress" id="upload-progress" hidden><div><span>Progreso general</span><output>0 de 0</output></div><progress value="0" max="1"></progress></div>
+      <div class="upload-result" id="upload-result" hidden role="status"></div>
+      <div class="form-actions"><button class="button button-secondary" type="button" data-close-upload>Cancelar</button><button class="button button-dark" id="submit-memories" type="submit">Compartir recuerdos</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="guest-video-dialog" id="guest-video-dialog" aria-labelledby="guest-video-title"><button type="button" class="viewer-close" aria-label="Cerrar video"><svg aria-hidden="true"><use href="#icon-close"/></svg></button><h2 id="guest-video-title" class="visually-hidden">Video compartido</h2><video controls playsinline preload="metadata"></video><div class="video-error" hidden></div><a class="button button-light" data-video-download target="_blank" rel="noopener">Descargar video</a></dialog>
+  <div class="guest-toast" id="guest-toast" role="status" aria-live="polite"></div>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="icon-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M5 20h14"/></symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5M6.2 8.5A7 7 0 0 1 18.8 7M17.8 15.5A7 7 0 0 1 5.2 17"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></symbol>
+  </svg>
+  <script type="module" src="js/recuerdos.js"></script>
+</body>
+</html>
